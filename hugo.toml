@@ -155,7 +155,7 @@ timeZone = "Asia/Seoul"
   verify_naver   = "67558bc01f225a55bd4fcf6dc0afd7188dbf5d70"
   verify_bing    = ""
   adsense_pub_id = "ca-pub-7608448237186938"
-  daum_verification = ""
+  daum_verification = "a6028bf56611a1f70129075b0a9110dd75e68833e0a717af70ca6a6ecace3943:4djnnmDYbaXJEU0i2qqWPQ=="
 
 # WP-W: 자매 매체 내비게이션(공유 테마 footer partial) — 자기 자신 제외, 형제 2개
 [[params.network_links]]
