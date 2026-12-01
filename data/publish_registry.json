@@ -598,6 +598,29 @@
       "slug_hint": "agent-cloud-redesigning-infrastructure-for-how-ai-works",
       "title": "에이전트 클라우드: AI가 일하는 방식에 맞춘 인프라의 재설계",
       "url": "https://insight.thishw.com/posts/agent-cloud-redesigning-infrastructure-for-how-ai-works/"
+    },
+    {
+      "content_id": "synapse:c7358cc5-b9ea-4816-af50-6e288d84b3a9-en",
+      "gate_version": "1.4.0",
+      "keywords": [
+        "agent cloud",
+        "AI agent",
+        "AI infrastructure",
+        "cloud computing",
+        "multi-agent systems",
+        "code execution environment",
+        "state management",
+        "long-term memory",
+        "computing resources",
+        "AI tool integration"
+      ],
+      "language": "en",
+      "path": "content/posts/2026-11-30-agent-cloud-redesigning-infrastructure-for-how-ai-works.en.md",
+      "platform": "github_site",
+      "published_at": "2026-12-01T05:20:01.608419Z",
+      "slug_hint": "agent-cloud-redesigning-infrastructure-for-how-ai-works",
+      "title": "Agent Cloud: Redesigning Infrastructure for How AI Works",
+      "url": "https://insight.thishw.com/en/posts/agent-cloud-redesigning-infrastructure-for-how-ai-works/"
     }
   ],
   "version": 1
