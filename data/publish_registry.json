@@ -575,6 +575,29 @@
       "slug_hint": "the-sequence-and-conditions-for-scalable-ai-automation",
       "title": "The Sequence and Conditions for Scalable AI Automation",
       "url": "https://insight.thishw.com/en/posts/the-sequence-and-conditions-for-scalable-ai-automation/"
+    },
+    {
+      "content_id": "synapse:c7358cc5-b9ea-4816-af50-6e288d84b3a9",
+      "gate_version": "1.4.0",
+      "keywords": [
+        "에이전트 클라우드",
+        "AI 에이전트",
+        "AI 인프라",
+        "클라우드 컴퓨팅",
+        "다중 에이전트",
+        "코드 실행 환경",
+        "상태 관리",
+        "장기 기억",
+        "컴퓨팅 자원",
+        "AI 도구 통합"
+      ],
+      "language": "ko",
+      "path": "content/posts/2026-11-30-agent-cloud-redesigning-infrastructure-for-how-ai-works.md",
+      "platform": "github_site",
+      "published_at": "2026-12-01T05:20:01.608419Z",
+      "slug_hint": "agent-cloud-redesigning-infrastructure-for-how-ai-works",
+      "title": "에이전트 클라우드: AI가 일하는 방식에 맞춘 인프라의 재설계",
+      "url": "https://insight.thishw.com/posts/agent-cloud-redesigning-infrastructure-for-how-ai-works/"
     }
   ],
   "version": 1
