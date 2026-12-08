@@ -151,6 +151,7 @@ timeZone = "Asia/Seoul"
   logo           = "/brand/wordmark.svg"
   logo_dark      = "/brand/wordmark-dark.svg"
   gtm_id         = "GTM-5B6XBNBH"
+  gtmdefer       = true  # 분석 태그를 load 이후로 지연(모바일 LCP·렌더링 대역폭 경합 제거, pulse/wave와 정합)
   verify_google  = "EvHXpDorbbKE9CntN4aVXNtiENA4ilq7byW4ncIlBSw"
   verify_naver   = "67558bc01f225a55bd4fcf6dc0afd7188dbf5d70"
   verify_bing    = ""
