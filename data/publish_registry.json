@@ -621,6 +621,52 @@
       "slug_hint": "agent-cloud-redesigning-infrastructure-for-how-ai-works",
       "title": "Agent Cloud: Redesigning Infrastructure for How AI Works",
       "url": "https://insight.thishw.com/en/posts/agent-cloud-redesigning-infrastructure-for-how-ai-works/"
+    },
+    {
+      "content_id": "synapse:09168405-a881-450f-9274-0d4e52021f24",
+      "gate_version": "",
+      "keywords": [
+        "인공지능 투자",
+        "AI 시장 동조화",
+        "포트폴리오 리밸런싱",
+        "선별 투자 전략",
+        "미국 AI 패권",
+        "AI 하위 섹터",
+        "AI 빌드아웃",
+        "HBM",
+        "바벨 전략",
+        "AI 밸류체인"
+      ],
+      "language": "ko",
+      "path": "content/posts/2026-07-02-ai-market-divergence-strategy.md",
+      "platform": "github_site",
+      "published_at": null,
+      "slug_hint": "ai-market-divergence-strategy",
+      "title": "동조화가 깨진 AI 시장: 패러다임 전환기 속 미국 중심의 정밀한 선별 투자 전략",
+      "url": "https://insight.thishw.com/posts/ai-market-divergence-strategy/"
+    },
+    {
+      "content_id": "synapse:48df8d79-5199-4346-8697-cad57d2791ab",
+      "gate_version": "",
+      "keywords": [
+        "하네스 엔지니어링",
+        "에이전트 AI",
+        "컨텍스트 엔지니어링",
+        "AI 에이전트 설계",
+        "루프 엔지니어링",
+        "에이전틱 AI",
+        "AI 개발 패러다임",
+        "Agent Model Harness",
+        "spec-driven 개발",
+        "에이전트 검증"
+      ],
+      "language": "ko",
+      "path": "content/posts/2026-07-02-harness-engineering-era.md",
+      "platform": "github_site",
+      "published_at": null,
+      "slug_hint": "harness-engineering-era",
+      "title": "하네스 엔지니어링 시대: Agent = Model + Harness가 바꾸는 AI 개발의 무게중심",
+      "url": "https://insight.thishw.com/posts/harness-engineering-era/"
     }
   ],
   "version": 1
