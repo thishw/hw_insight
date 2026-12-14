@@ -138,6 +138,10 @@ timeZone = "Asia/Seoul"
 
 [params]
   author         = "HW"
+  # 저자 엔티티 연결(2026-12-14, 테마 author_id/author_same_as) — 글 author·소개 페이지 mainEntity가
+  # thishw.com 허브의 Person 노드(@id, thishw/hub ProfilePage)를 가리킨다. 화면의 소개 페이지가 thishw.com을 링크한다.
+  author_id      = "https://thishw.com/#person"
+  author_same_as = ["https://thishw.com/"]
   site_key       = "hw_insight"
   tier           = "A"
   show_hero      = true  # 글 본문 상단 일러스트(og_image) — 목록엔 보이는데 본문엔 없던 문제(2026-09-29)
