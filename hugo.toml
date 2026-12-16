@@ -39,6 +39,10 @@ timeZone = "Asia/Seoul"
       name   = "생각"
       pageRef = "/categories/생각/"
       weight = 4
+    [[languages.ko.menu.main]]
+      name   = "전체 글"
+      pageRef = "/posts/"
+      weight = 5
     [languages.ko.params]
       author_url = "https://insight.thishw.com/about/"
       label_byline = "글쓴이"
@@ -80,6 +84,10 @@ timeZone = "Asia/Seoul"
       name   = "Categories"
       pageRef = "/categories/"
       weight = 2
+    [[languages.en.menu.main]]
+      name   = "All Posts"
+      pageRef = "/posts/"
+      weight = 3
     [languages.en.params]
       author_url = "https://insight.thishw.com/en/about/"
       label_byline = "By"

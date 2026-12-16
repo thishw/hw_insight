@@ -1,5 +1,6 @@
 ---
 title: "투자"
+translationKey: "cat-investing"
 description: "시장 구조와 자본 흐름 분석 — 기술 이해를 바탕으로 한 투자 관점"
 ---
 

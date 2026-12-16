@@ -1,5 +1,6 @@
 ---
 title: "테크"
+translationKey: "cat-tech"
 description: "AI·소프트웨어·에이전트 엔지니어링 — 기술의 방향을 읽고 실전에 적용한 기록"
 ---
 
