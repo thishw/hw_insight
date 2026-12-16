@@ -1,5 +1,6 @@
 ---
 title: "생각"
+translationKey: "cat-thoughts"
 description: "지식 시스템·일하는 방식·전략 — 분류를 넘는 사고의 기록"
 ---
 
