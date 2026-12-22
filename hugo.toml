@@ -44,6 +44,7 @@ timeZone = "Asia/Seoul"
       pageRef = "/posts/"
       weight = 5
     [languages.ko.params]
+      home_title = "HW Insight — 기술과 투자, 그 사이의 생각들"
       author_url = "https://insight.thishw.com/about/"
       label_byline = "글쓴이"
       # 명시 정의는 선택이지만 권장(테마 기본값이 바뀌면 조용히 흔들린다) — 값은
@@ -89,6 +90,7 @@ timeZone = "Asia/Seoul"
       pageRef = "/posts/"
       weight = 3
     [languages.en.params]
+      home_title = "HW Insight — Notes on Technology and Investing"
       author_url = "https://insight.thishw.com/en/about/"
       label_byline = "By"
       # WP-10: date_format이 top-level [params]에만 있어 en 페이지 날짜가
@@ -108,7 +110,7 @@ timeZone = "Asia/Seoul"
       # 한국어 기본값이 /en/에도 그대로 노출됐다 — 이 사이트 전용 결함(pulse/
       # wave는 top-level에 영문 기본값을 이미 정의해 뒀음). 테마가 참조하는
       # label_* 23개 전부를 여기서 정의한다.
-      description               = "Turning thinking into structure, and structure into publication — knowledge insights by HW."
+      description               = "Notes by HW on technology and investing: how AI, chips and markets are changing, and the frameworks used to read them."
       og_locale                 = "en_US"
       label_home                = "Home"
       label_search              = "Search"
