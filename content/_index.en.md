@@ -1,6 +1,6 @@
 ---
 title: "HW Insight"
-description: "Turning thinking into structure, and structure into publication — knowledge insights by HW."
+description: "Notes by HW on technology and investing: how AI, chips and markets are changing, and the frameworks used to read them."
 ---
 
 Notes on technology, investing, and the ideas that emerge between the two.
