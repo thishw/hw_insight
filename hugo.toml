@@ -137,6 +137,18 @@ timeZone = "Asia/Seoul"
       label_ai_image            = "AI-generated illustration"
 
 # 홈에서 검색 색인(index.json) 생성 — 공통 Module의 클라이언트 검색이 사용
+    # 자매 매체 최신 글은 같은 언어끼리 잇는다(2026-12-27) — 최상위 [[params.network_links]]는 한국어판용.
+    [[languages.en.params.network_links]]
+      name = "The Korea Pulse"
+      url  = "https://pulse.koreasignals.com/"
+      feed = "https://pulse.koreasignals.com/index.xml"
+      latest = 5
+    [[languages.en.params.network_links]]
+      name = "The Korea Wave"
+      url  = "https://wave.koreasignals.com/"
+      feed = "https://wave.koreasignals.com/index.xml"
+      latest = 5
+
 [outputs]
   home = ["HTML", "RSS", "JSON", "llms"]
 
@@ -175,13 +187,13 @@ timeZone = "Asia/Seoul"
 # WP-W: 자매 매체 내비게이션(공유 테마 footer partial) — 자기 자신 제외, 형제 2개
 [[params.network_links]]
   name = "The Korea Pulse"
-  url  = "https://pulse.koreasignals.com/"
-  feed = "https://pulse.koreasignals.com/index.xml"
+  url  = "https://pulse.koreasignals.com/ko/"
+  feed = "https://pulse.koreasignals.com/ko/index.xml"
   latest = 5
 [[params.network_links]]
   name = "The Korea Wave"
-  url  = "https://wave.koreasignals.com/"
-  feed = "https://wave.koreasignals.com/index.xml"
+  url  = "https://wave.koreasignals.com/ko/"
+  feed = "https://wave.koreasignals.com/ko/index.xml"
   latest = 5
 
 [taxonomies]
