@@ -4,6 +4,8 @@ date: "2026-09-29"
 draft: false
 description: "자동화 공포와 시장 과열을 경계하고, 기술 변화의 속도와 개인의 학습·역량 성장 가능성을 함께 살펴야 하는 이유를 분석한다."
 slug: "before-the-speed-of-automation"
+url: "/articles/before-the-speed-of-automation/"
+aliases: ["/posts/before-the-speed-of-automation/"]
 keywords: ["자동화", "생성형 AI", "일자리 변화", "직무 전환", "재교육", "역량 강화", "시장 과열", "가격 변동성", "자동화 노출", "개인 역량 성장"]
 categories: ["투자", "생각", "테크"]
 media_type: "article"

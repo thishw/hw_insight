@@ -4,6 +4,8 @@ date: "2026-09-28"
 draft: false
 description: "Explore a dual-rotation strategy that uses AI to lower the cost of failure, iterate experiments rapidly, and hold proven quality companies for the long term"
 slug: "dual-rotation-strategy"
+url: "/en/articles/dual-rotation-strategy/"
+aliases: ["/posts/dual-rotation-strategy/"]
 keywords: ["AI era", "dual rotation strategy", "AI experimentation", "portfolio turnover", "Jevons paradox", "AI cost reduction", "AI compute demand", "AI infrastructure investment", "data centers·semiconductors·power", "long-term investment in high-quality companies"]
 categories: ["Investing", "Tech", "Thoughts"]
 media_type: "article"

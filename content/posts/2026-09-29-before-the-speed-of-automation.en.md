@@ -4,6 +4,8 @@ date: "2026-09-29"
 draft: false
 description: "Explore why we must guard against automation fears and market hype while considering the pace of technological change and our capacity to learn and grow."
 slug: "before-the-speed-of-automation"
+url: "/en/articles/before-the-speed-of-automation/"
+aliases: ["/posts/before-the-speed-of-automation/"]
 keywords: ["automation", "generative AI", "job changes", "career transition", "retraining", "skill enhancement", "market overheating", "price volatility", "automation exposure", "individual skill growth"]
 categories: ["Investing", "Thoughts", "Tech"]
 media_type: "article"
