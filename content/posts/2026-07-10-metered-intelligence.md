@@ -4,6 +4,8 @@ date: "2026-07-10"
 draft: false
 description: "AI 무제한 요금제가 저물고 토큰 사용량만큼 과금하는 '지능의 계량기 시대'가 왔다. 사람 속도로 설계된 정액제가 기계 속도로 도는 에이전트를 감당하지 못한 결과다. 작업별로 알맞은 모델을 고르는 지능 라우팅 역량이 개인과 기업의 새로운 비용 역량이 된다."
 slug: "metered-intelligence"
+url: "/articles/metered-intelligence/"
+aliases: ["/posts/metered-intelligence/"]
 keywords: ["생성형 AI", "토큰 과금", "종량제 과금", "앤트로픽", "지능 라우팅", "무제한 요금제", "AI 비용", "AI 모델"]
 categories: ["테크", "생각"]
 media_type: "article"

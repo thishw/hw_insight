@@ -4,6 +4,8 @@ date: "2026-07-10"
 draft: false
 description: "With unlimited AI plans failing to handle machine-speed agents, the metered intelligence era of token-based billing has arrived, making intelligent model"
 slug: "metered-intelligence"
+url: "/en/articles/metered-intelligence/"
+aliases: ["/posts/metered-intelligence/"]
 keywords: ["generative AI", "token billing", "pay-as-you-go pricing", "Anthropic", "intelligent routing", "unlimited plan", "AI cost", "AI model"]
 categories: ["Tech", "Thoughts"]
 media_type: "article"
