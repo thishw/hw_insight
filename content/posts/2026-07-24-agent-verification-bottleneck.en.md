@@ -4,6 +4,8 @@ date: "2026-07-24"
 draft: false
 description: "While AI agents explode code production, human review limits create severe verification bottlenecks, highlighting the fatal security debt of unverified AI code"
 slug: "agent-verification-bottleneck"
+url: "/en/articles/agent-verification-bottleneck/"
+aliases: ["/posts/agent-verification-bottleneck/"]
 keywords: ["AI code generation", "code review bottleneck", "agent harness", "pull request queue", "security debt", "vulnerability density", "LLM code validation", "productivity bottleneck"]
 categories: ["Tech", "Thoughts"]
 media_type: "article"

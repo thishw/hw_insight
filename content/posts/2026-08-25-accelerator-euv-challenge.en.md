@@ -4,6 +4,8 @@ date: "2026-08-25"
 draft: false
 description: "Terafab, Musk's mega semiconductor plant in Texas, aims to challenge ASML's monopoly by generating lithography light with a particle accelerator and"
 slug: "accelerator-euv-challenge"
+url: "/en/articles/accelerator-euv-challenge/"
+aliases: ["/posts/accelerator-euv-challenge/"]
 keywords: ["terafab", "Elon Musk", "free electron laser FEL", "ASML EUV", "semiconductor fab", "particle accelerator", "AI chip", "Intel Foundry", "SpaceX semiconductor", "EUV lithography"]
 categories: ["Tech", "Investing"]
 media_type: "article"

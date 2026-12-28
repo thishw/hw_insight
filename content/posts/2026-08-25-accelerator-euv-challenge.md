@@ -4,6 +4,8 @@ date: "2026-08-25"
 draft: false
 description: "머스크가 텍사스에 짓는 초대형 반도체 공장 테라팹. ASML EUV의 주석 방식 대신 입자가속기와 자유전자레이저(FEL)로 노광 광원을 만들어 ASML 독점에 도전하는 구상을 정리했다."
 slug: "accelerator-euv-challenge"
+url: "/articles/accelerator-euv-challenge/"
+aliases: ["/posts/accelerator-euv-challenge/"]
 keywords: ["테라팹", "일론 머스크", "자유전자레이저 FEL", "ASML EUV", "반도체 공장", "입자가속기", "AI 반도체", "인텔 파운드리", "스페이스X 반도체", "EUV 노광"]
 categories: ["테크", "투자"]
 media_type: "article"

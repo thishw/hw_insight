@@ -4,6 +4,8 @@ date: "2026-11-30"
 draft: false
 description: "Explore how agent clouds redesign AI infrastructure by combining reasoning, execution, state management, tool access, and multi-agent coordination."
 slug: "agent-cloud-redesigning-infrastructure-for-how-ai-works"
+url: "/en/articles/agent-cloud-redesigning-infrastructure-for-how-ai-works/"
+aliases: ["/posts/agent-cloud-redesigning-infrastructure-for-how-ai-works/"]
 keywords: ["agent cloud", "AI agent", "AI infrastructure", "cloud computing", "multi-agent systems", "code execution environment", "state management", "long-term memory", "computing resources", "AI tool integration"]
 categories: ["Tech"]
 media_type: "article"

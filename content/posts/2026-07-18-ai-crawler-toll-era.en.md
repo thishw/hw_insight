@@ -4,6 +4,8 @@ date: "2026-07-18"
 draft: false
 description: "As AI crawling collapses the web's free traffic reward system, we analyze publisher survival strategies and the new monetization infrastructure, including"
 slug: "ai-crawler-toll-era"
+url: "/en/articles/ai-crawler-toll-era/"
+aliases: ["/posts/ai-crawler-toll-era/"]
 keywords: ["AI", "web crawling", "traffic compensation", "Cloudflare", "bot blocking", "content monetization", "metered billing", "content licensing", "RSL 1.0", "long-tail publisher"]
 categories: ["Tech", "Thoughts"]
 media_type: "article"
