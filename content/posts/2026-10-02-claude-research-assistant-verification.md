@@ -4,6 +4,8 @@ date: "2026-10-02"
 draft: false
 description: "Claude를 신뢰할 수 있는 연구 보조자로 활용하기 위한 문헌 조사, 정량 분석, 재현, 실험, 인간 검토의 단계별 검증 전략을 소개한다."
 slug: "claude-research-assistant-verification"
+url: "/articles/claude-research-assistant-verification/"
+aliases: ["/posts/claude-research-assistant-verification/"]
 keywords: ["Claude 연구 보조자", "AI 연구 검증", "과학적 안목", "문헌 조사", "대규모 유전체 데이터", "유전체 패턴 분석", "정량 분석", "연구 재현성", "생물학적 시스템 발견", "인간 검토"]
 categories: ["테크", "생각"]
 media_type: "article"

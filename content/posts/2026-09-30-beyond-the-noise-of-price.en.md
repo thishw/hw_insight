@@ -4,6 +4,8 @@ date: "2026-09-30"
 draft: false
 description: "Explore the essence of long-term investing: ignoring market volatility, assessing value and probability, and repeatedly making favorable bets."
 slug: "beyond-the-noise-of-price"
+url: "/en/articles/beyond-the-noise-of-price/"
+aliases: ["/posts/beyond-the-noise-of-price/"]
 keywords: ["value investing", "value for money", "market volatility", "long-term investing", "expected return", "probabilistic investing", "company value", "emotional control", "herd mentality", "favorable bets"]
 categories: ["Investing", "Thoughts"]
 media_type: "article"

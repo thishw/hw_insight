@@ -4,6 +4,8 @@ date: "2026-09-30"
 draft: false
 description: "시장 변동성에 흔들리지 않고 가격 대비 가치와 확률을 판단해 유리한 베팅을 반복하는 장기 투자의 본질을 살펴본다."
 slug: "beyond-the-noise-of-price"
+url: "/articles/beyond-the-noise-of-price/"
+aliases: ["/posts/beyond-the-noise-of-price/"]
 keywords: ["가치투자", "가격 대비 가치", "시장 변동성", "장기 투자", "기대수익", "확률적 투자", "기업 가치", "감정 통제", "군중심리", "유리한 베팅"]
 categories: ["투자", "생각"]
 media_type: "article"
