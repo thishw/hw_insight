@@ -4,6 +4,8 @@ date: "2026-10-02"
 draft: false
 description: "Discover a step-by-step verification strategy for using Claude as a trusted research assistant through literature review, quantitative analysis, replication"
 slug: "claude-research-assistant-verification"
+url: "/en/articles/claude-research-assistant-verification/"
+aliases: ["/posts/claude-research-assistant-verification/"]
 keywords: ["Claude research assistant", "AI research validation", "scientific judgment", "literature review", "large-scale genomic data", "genomic pattern analysis", "quantitative analysis", "research reproducibility", "biological system discovery", "human review"]
 categories: ["Tech", "Thoughts"]
 media_type: "article"
