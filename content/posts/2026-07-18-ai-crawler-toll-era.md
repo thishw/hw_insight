@@ -4,6 +4,8 @@ date: "2026-07-18"
 draft: false
 description: "AI 크롤링으로 웹의 무상 트래픽 보상 구조가 붕괴했다. 클라우드플레어의 봇 차단, 데이터 라이선스(RSL) 도입 등 정보 입출력 양단에 구축되는 새로운 과금 인프라와 퍼블리셔의 생존 전략을 분석한다."
 slug: "ai-crawler-toll-era"
+url: "/articles/ai-crawler-toll-era/"
+aliases: ["/posts/ai-crawler-toll-era/"]
 keywords: ["AI", "웹 크롤링", "트래픽 보상", "클라우드플레어", "봇 차단", "콘텐츠 과금", "종량 과금", "콘텐츠 라이선스", "RSL 1.0", "롱테일 퍼블리셔"]
 categories: ["테크", "생각"]
 media_type: "article"

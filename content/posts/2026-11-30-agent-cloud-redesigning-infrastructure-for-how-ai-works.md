@@ -4,6 +4,8 @@ date: "2026-11-30"
 draft: false
 description: "에이전트 클라우드가 추론·실행·상태 관리·도구 접근·다중 에이전트 조정을 결합해 AI 인프라를 재설계하는 방식을 살펴본다."
 slug: "agent-cloud-redesigning-infrastructure-for-how-ai-works"
+url: "/articles/agent-cloud-redesigning-infrastructure-for-how-ai-works/"
+aliases: ["/posts/agent-cloud-redesigning-infrastructure-for-how-ai-works/"]
 keywords: ["에이전트 클라우드", "AI 에이전트", "AI 인프라", "클라우드 컴퓨팅", "다중 에이전트", "코드 실행 환경", "상태 관리", "장기 기억", "컴퓨팅 자원", "AI 도구 통합"]
 categories: ["테크"]
 media_type: "article"
